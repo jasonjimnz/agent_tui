@@ -1,0 +1,11 @@
+ipython
+python-dotenv
+boto3
+openai
+qdrant-client
+duckdb
+langchain
+langchain-openai
+rich
+arize-phoenix
+openinference-instrumentation-openai

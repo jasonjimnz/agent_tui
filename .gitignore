@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.local
+
+# Local databases and runtime artifacts
+*.duckdb
+*.duckdb.wal
+
+# Logs and outputs
+*.log
+
+# IDE
+.vscode/
