@@ -48,6 +48,8 @@ This repository does not auto-run Docker from scripts, so you must start contain
 ## LM Studio Models and VRAM (4096 Context Window)
 This setup uses LM Studio for both chat and embeddings.
 
+Chat model selection is now controlled by `.env` via `OPENAI_MODEL`.
+
 Chat models used during testing:
 - `liquid/lfm2.5-1.2b`
 - `nvidia/nemotron-3-nano-4b`
@@ -91,6 +93,7 @@ Then update values in `.env`.
 
 Minimum required variables:
 - `OPENAI_API_KEY` (for LM Studio, `lm-studio` is valid)
+- `OPENAI_MODEL` (chat model name exposed by LM Studio)
 - `LM_STUDIO_HOST`
 - `LM_STUDIO_EMBEDDING_MODEL`
 - `QDRANT_HOST`
@@ -103,6 +106,7 @@ Minimum required variables:
 - `S3_ADDRESSING_STYLE`
 
 Recommended values:
+- `OPENAI_MODEL=liquid/lfm2.5-1.2b`
 - `LM_STUDIO_HOST=http://localhost:1234/v1`
 - `S3_ADDRESSING_STYLE=path`
 - `MODEL_CONTEXT_WINDOW=4096`

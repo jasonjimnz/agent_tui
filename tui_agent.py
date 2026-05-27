@@ -44,7 +44,7 @@ class AppConfig:
         # This public agent is LM Studio-only by design.
         self.openai_api_key = os.getenv("OPENAI_API_KEY", "lm-studio")
         self.openai_base_url = lm_host
-        self.openai_model = "liquid/lfm2.5-1.2b"
+        self.openai_model = os.getenv("OPENAI_MODEL", "")
         self.chat_max_tokens = int(os.getenv("CHAT_MAX_TOKENS", "1024"))
         self.model_context_window = int(os.getenv("MODEL_CONTEXT_WINDOW", "4096"))
 
